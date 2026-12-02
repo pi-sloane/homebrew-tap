@@ -4,26 +4,26 @@
 class Sloane < Formula
   desc "Gives your coding agent your organization's security context from Pi"
   homepage "https://github.com/pi-sloane/cli"
-  version "0.9.0"
+  version "0.9.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/pi-sloane/cli/releases/download/v0.9.0/sloane-darwin-arm64.zip"
-      sha256 "a51aa716a18b1e449911a6e1c68ced66dd1855e5afa324ec246b78c443127003"
+      url "https://github.com/pi-sloane/cli/releases/download/v0.9.1/sloane-darwin-arm64.zip"
+      sha256 "d97692fb8acb29043f06af3255cf232653ada014e6c89b1458504907a08a96cd"
     else
-      url "https://github.com/pi-sloane/cli/releases/download/v0.9.0/sloane-darwin-x64.zip"
-      sha256 "19ea7f6e8b15a140983975a2f79661663c1284240523eaf631f22a3938bfa7df"
+      url "https://github.com/pi-sloane/cli/releases/download/v0.9.1/sloane-darwin-x64.zip"
+      sha256 "0bf56ea4b879e4038e2de0ba255f9a79ab09ddda1c887387cd8747608e5b4562"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/pi-sloane/cli/releases/download/v0.9.0/sloane-linux-arm64.tar.gz"
-      sha256 "793efbba04d418de1639d5eb406b569b913085107a3efb9805e5c67c4b8fe373"
+      url "https://github.com/pi-sloane/cli/releases/download/v0.9.1/sloane-linux-arm64.tar.gz"
+      sha256 "1cf52c058226f2b3d35bcb0f9238a116660f0b552b2ff6e75da1c0743ac844f6"
     else
-      url "https://github.com/pi-sloane/cli/releases/download/v0.9.0/sloane-linux-x64.tar.gz"
-      sha256 "e15b1859bd6f130b49df13a375e3d49728f1b12f6499c8a200ce5e611df2f2ce"
+      url "https://github.com/pi-sloane/cli/releases/download/v0.9.1/sloane-linux-x64.tar.gz"
+      sha256 "76047ee20fae2ef26702c763de9b6125fe3ae11353eb3fe6ecde6d4864accb4e"
     end
   end
 
